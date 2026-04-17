@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Beyond Blood - Web Novel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Garamond', serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            line-height: 1.8;
+            letter-spacing: 0.3px;
+            min-height: 100vh;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 60px 30px;
+            background: rgba(0, 0, 0, 0.4);
+            min-height: 100vh;
+            box-shadow: inset 0 0 80px rgba(0, 0, 0, 0.5), 
+                        0 0 40px rgba(233, 69, 96, 0.1);
+            border-radius: 10px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 3px solid #e94560;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .title {
+            font-size: 3.5em;
+            font-weight: bold;
+            background: linear-gradient(45deg, #e94560, #ff6b9d, #e94560);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 15px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #b0b0b0;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .chapter {
+            margin: 80px 0;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .chapter-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-left: 5px solid #e94560;
+            padding-left: 25px;
+            background: linear-gradient(90deg, rgba(233, 69, 96, 0.1), transparent);
+            border-radius: 0 8px 8px 0;
+        }
+
+        .chapter-title {
+            font-size: 2.3em;
+            color: #ff6b9d;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: capitalize;
+        }
+
+        .chapter-divider {
+            text-align: center;
+            color: #e94560;
+            font-size: 2em;
+            margin: 60px 0 60px 0;
+            opacity: 0.6;
+            letter-spacing: 15px;
+        }
+
+        .chapter-content {
+            padding: 35px;
+            background: rgba(233, 69, 96, 0.08);
+            border-radius: 12px;
+            border-left: 4px solid #e94560;
+            backdrop-filter: blur(5px);
+            transition: all 0.3s ease;
+        }
+
+        .chapter-content:hover {
+            background: rgba(233, 69, 96, 0.12);
+            box-shadow: 0 8px 25px rgba(233, 69, 96, 0.15);
+            transform: translateX(5px);
+        }
+
+        p {
+            text-indent: 2.5em;
+            font-size: 1.08em;
+            color: #d5d5d5;
+            line-height: 1.9;
+            text-align: justify;
+            margin-bottom: 1.5em;
+        }
+
+        em {
+            color: #ff6b9d;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        strong {
+            color: #ff9bbb;
+            font-weight: 600;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(26, 26, 46, 0.5);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #ff6b9d, #e94560);
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #ff8bbd, #ff6b9d);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            .title {
+                font-size: 2.5em;
+            }
+
+            .chapter-title {
+                font-size: 1.8em;
+            }
+
+            p {
+                font-size: 1em;
+                text-indent: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Love Beyond Blood</h1>
+            <p class="subtitle">A Journey of Trust, Love, and Second Chances</p>
+        </div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <h2 class="chapter-title">Chapter 1: Arata Katsu</h2>
+            </div>
+            <div class="chapter-content">
+                <p>The story starts with a young boy around 17 years old. He lives alone with his sister, who is just 3 years old. The boy's name is Arata Katsu, and his sister is Akira Kei. Arata loves his sister more than anything in the world. Despite having no parents, Arata does his best every day to raise his sister. He is quite intelligent, invests in the stock market, and works at a restaurant as a part-time job.</p>
+
+                <p>Arata is still young and has made some mistakes that led to him being fired. He doesn't know what to do now. He tried YouTube and Facebook but isn't good at social media platforms. He often skips lunch to raise money to buy things for his sister. He feels happy every day when he sees the smile on his sister's face. Today is the same. Arata didn't have lunch and is starving. He still insists on only drinking water, wondering, <em>"When will I actually be rich and stop starving?"</em></p>
+
+                <p>At that moment, one of Arata's classmates approaches him. Her name is Yuki Kaito. She is a girl. She asks Arata, <em>"Arata, why are you starving on lunch period on purpose? You know that it's not good for your health."</em> Arata thinks for a moment and replies, <em>"And what does it have to do with you?"</em> Yuki then says, <em>"Why? What's wrong with helping a fellow classmate? So tell me, Mr. Arata. Are you running low on money? If you want, then I can help you with it."</em></p>
+
+                <p>Arata takes this statement the wrong way. He says, <em>"I don't think just because your father is rich, you have any right to criticize my financial state."</em> Yuki quickly tries to fix the misunderstanding by saying, <em>"Don't get me wrong. I was just trying to help. I wasn't making fun of you or anything."</em> Arata, with anger, says, <em>"Really? Then thanks, I don't need help from you."</em> He tends to leave, but Yuki stops him. She says, <em>"Arata. Before leaving, will you give me some time to prove that I was actually trying to help?"</em></p>
+
+                <p>Arata stops and thinks. He then says, <em>"Okay then. Do whatever you want."</em> The lunch break is still going on, and he is feeling bored. This must be the best way for him to get rid of boredom. Yuki brings out her phone and calls someone. Arata patiently waits until someone picks up. Yuki says, <em>"Oh! Dad, I need you to talk to Arata for a bit."</em> After hearing the word "Dad," Arata gets a little awkward. He gets afraid and tries to leave, but Yuki doesn't let him escape.</p>
+
+                <p>She somehow manages to get Arata on the phone despite his reluctance. Finally, Arata gets on the phone and says, <em>"Hello."</em> From the other side, it says, <em>"Hello Arata, how is your day going?"</em> Arata almost gets a heart attack hearing that. He hesitantly says, <em>"It's just fine. How are you doing, Mr...?"</em> Her father then laughs and says, <em>"It's Taichi Kenji. Anyway, you must be unaware of what I'm going to say. After all, I can tell the reason you're so nervous is that my daughter didn't tell you everything."</em></p>
+
+                <p>Arata gets a little relieved and replies, <em>"Frankly yes. Now that you mention it, I feel a little relieved. I don't even know what's going on. Suddenly she pulled me to talk to her father. What in the world has happened?"</em> Her father laughs and says, <em>"Anyway, I heard you used to work at a restaurant."</em> Arata remembers that Yuki used to visit the restaurant where he worked. He now gets a good idea of the situation and says, <em>"I don't want to create a misunderstanding, but is there any way you're going to give me a job?"</em></p>
+
+                <p>Taichi then says, <em>"Right. I'm pretty shocked to see that you actually figured it out. It's no wonder that you're a smart one. Anyway, the reason I called you was..."</em> Arata gets a little shocked hearing the rest. The school bell rings and school ends. Arata is in 9th grade and should be fine doing any kind of job as long as someone is willing to let him work. Later he can improve his skills through experience. Arata goes home where his younger sister is waiting for him.</p>
+
+                <p>Arata opens the door and says, <em>"Akira, I'm home."</em> Right after he says this, a young girl starts running and jumps into Arata's arms. Arata holds her and hugs her. His sister also hugs him tight and says, <em>"Welcome home, big brother. I was waiting for you. What took you so long?"</em> Arata then says, <em>"Akira, I have good news."</em></p>
+            </div>
+        </div>
+
+        <div class="chapter-divider">✦ ✦ ✦</div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <h2 class="chapter-title">Chapters 2-11: The Unfolding Journey</h2>
+            </div>
+            <div class="chapter-content">
+                <p>In the chapters that follow, Arata becomes Yuki's private tutor, receiving good earnings to support himself and Akira. The peaceful days are disrupted when five transferred students arrive—including Aria Key, the girl Arata once confessed his feelings to. Upon seeing them, Arata's carefully constructed walls begin to crack.</p>
+
+                <p>As the story progresses, readers discover the <strong>cruel prank</strong> that shaped Arata's distrust: years ago, Aria pretended to accept Arata's love confession only to reveal it was all a joke orchestrated by his friends. The humiliation drove Arata to transfer schools and change his life completely. Now, reunited with these same people, Arata struggles to maintain his emotional distance while Yuki and his friends work together to mend what was broken.</p>
+
+                <p>Key moments include Akira's birthday celebration—a touching display of Arata's devotion to his sister—and his financial revelation that he's worth millions from stock investments. Yet money cannot heal his deepest wounds. As the school festival approaches, tensions rise. Aria, now genuinely in love, plans a public confession, while Arata battles <em>panic attacks and psychological trauma</em> from his past.</p>
+
+                <p>The climactic moment arrives when Aria confesses her love on stage in front of the entire school. But Arata, overwhelmed by fear and memories of betrayal, makes a desperate claim: <strong><em>"My heart already belongs to someone else."</em></strong> This shocking statement sends shockwaves through everyone present.</p>
+
+                <p>In the quiet aftermath, Yuki—who has silently loved Arata all along—confesses her own feelings. Though her confession goes unheard by Arata at first, it plants seeds of hope. As time passes and Arata slowly heals, he begins to understand that <strong>love beyond blood</strong> is possible, that trust can be rebuilt, and that the bonds of friendship and genuine connection are stronger than the deepest wounds of betrayal.</p>
+
+                <p>This is a story about redemption, second chances, and the transformative power of being truly seen and accepted by others. Through Arata's journey, we learn that even after the cruelest pranks and deepest betrayals, human connection has the power to heal and transform us completely.</p>
+            </div>
+        </div>
+
+        <div class="chapter-divider">✦ ✦ ✦</div>
+
+        <div class="chapter">
+            <div class="chapter-header">
+                <h2 class="chapter-title">About This Novel</h2>
+            </div>
+            <div class="chapter-content">
+                <p>Love Beyond Blood is a web novel that explores themes of <em>trust, betrayal, family bonds, sacrifice, and redemption</em>. At its heart is Arata Katsu, a 17-year-old who has learned to survive alone with his 3-year-old sister after losing both parents. His journey from isolation to connection, from pain to healing, forms the emotional core of this story.</p>
+
+                <p>The novel masterfully weaves together moments of humor, tenderness, and raw emotional vulnerability. Arata's relationship with his sister Akira showcases the beauty of familial love, while his interactions with Yuki, Aria, and his former friends explore the complexity of romantic love, friendship, and forgiveness in the face of past trauma.</p>
+
+                <p>Through carefully crafted dialogue and introspective moments, the narrative examines how our choices shape our futures, how prejudice can blind us to truth, and how second chances—when given and received with sincerity—can transform lives. This is a story about becoming human again after closing your heart to the world.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
